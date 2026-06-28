@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="DiwanAI — Enterprise LLM infrastructure that transforms institutional document corpora into specialized AI knowledge systems. Based in Algeria."/>
+<meta property="og:title" content="DiwanAI — Intelligence from Your Documents"/>
+<meta property="og:description" content="Turn theses, reports and archives into a living AI knowledge base using RAG and fine-tuning."/>
+<meta property="og:image" content="logo.png"/>
+<title>DiwanAI — Intelligence from Your Documents</title>
+<link rel="icon" type="image/png" href="logo.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="#">
+    <img src="logo.png" alt="DiwanAI Logo"/>
+    <span>Dīwān AI</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#how">How it Works</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#usecases">Use Cases</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+  <a class="nav-cta" href="#contact">Request a Demo</a>
+  <button class="nav-hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#how" onclick="toggleMenu()">How it Works</a>
+  <a href="#products" onclick="toggleMenu()">Products</a>
+  <a href="#usecases" onclick="toggleMenu()">Use Cases</a>
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#contact" onclick="toggleMenu()" class="mobile-cta">Request a Demo</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <p class="hero-eyebrow fade-up">Enterprise LLM Infrastructure · Algeria</p>
+  <h1 class="fade-up-2">Turn Your Document Archives<br/>into <em>Living Intelligence</em></h1>
+  <p class="hero-sub fade-up-3">DiwanAI transforms institutional corpora — theses, reports, and archives — into specialized AI knowledge systems tailored to your domain, using RAG and fine-tuning on sovereign infrastructure.</p>
+  <div class="hero-actions fade-up-4">
+    <a class="btn-primary" href="#products">Explore Our Products</a>
+    <a class="btn-secondary" href="#how">See How It Works</a>
+  </div>
+  <div class="hero-diagram fade-up-4">
+    <svg viewBox="0 0 760 200" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="flowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#1A7A8A"/>
+          <stop offset="100%" stop-color="#00C2CB"/>
+        </linearGradient>
+        <filter id="glow">
+          <feGaussianBlur stdDeviation="3" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+      <g opacity="0.5">
+        <line x1="165" y1="100" x2="230" y2="100" stroke="url(#flowGrad)" stroke-width="1.5" stroke-dasharray="5,4">
+          <animate attributeName="stroke-dashoffset" values="18;0" dur="1.2s" repeatCount="indefinite"/>
+        </line>
+        <line x1="370" y1="100" x2="440" y2="100" stroke="url(#flowGrad)" stroke-width="1.5" stroke-dasharray="5,4">
+          <animate attributeName="stroke-dashoffset" values="18;0" dur="1.2s" repeatCount="indefinite"/>
+        </line>
+        <line x1="570" y1="100" x2="630" y2="100" stroke="url(#flowGrad)" stroke-width="1.5" stroke-dasharray="5,4">
+          <animate attributeName="stroke-dashoffset" values="18;0" dur="1.2s" repeatCount="indefinite"/>
+        </line>
+        <polygon points="230,95 240,100 230,105" fill="#00C2CB" opacity="0.8"/>
+        <polygon points="440,95 450,100 440,105" fill="#00C2CB" opacity="0.8"/>
+        <polygon points="630,95 640,100 630,105" fill="#00C2CB" opacity="0.8"/>
+      </g>
+      <g transform="translate(20,40)">
+        <rect x="0" y="0" width="140" height="120" rx="8" fill="none" stroke="rgba(0,194,203,0.2)" stroke-width="1"/>
+        <rect x="20" y="20" width="36" height="46" rx="3" fill="none" stroke="#1A7A8A" stroke-width="1.5"/>
+        <rect x="24" y="15" width="36" height="46" rx="3" fill="none" stroke="#1A7A8A" stroke-width="1.5"/>
+        <rect x="28" y="10" width="36" height="46" rx="3" fill="rgba(26,122,138,0.15)" stroke="#00C2CB" stroke-width="1.5"/>
+        <text x="46" y="38" fill="#00C2CB" font-size="9" font-family="Inter" font-weight="600" text-anchor="middle">PDF</text>
+        <line x1="36" y1="44" x2="56" y2="44" stroke="#00C2CB" stroke-width="1" opacity="0.5"/>
+        <line x1="36" y1="49" x2="56" y2="49" stroke="#00C2CB" stroke-width="1" opacity="0.5"/>
+        <rect x="78" y="28" width="36" height="28" rx="3" fill="rgba(26,122,138,0.1)" stroke="#1A7A8A" stroke-width="1.5"/>
+        <text x="96" y="46" fill="#8DA5B5" font-size="7" font-family="Inter" text-anchor="middle">ARCHIVE</text>
+        <text x="70" y="90" fill="#8DA5B5" font-size="10" font-family="Inter" text-anchor="middle">Raw Corpus</text>
+      </g>
+      <g transform="translate(250,30)">
+        <rect x="0" y="0" width="110" height="140" rx="8" fill="rgba(0,194,203,0.04)" stroke="rgba(0,194,203,0.3)" stroke-width="1.5"/>
+        <circle cx="55" cy="35" r="10" fill="rgba(0,194,203,0.2)" stroke="#00C2CB" stroke-width="1.5" filter="url(#glow)"/>
+        <circle cx="25" cy="70" r="7" fill="rgba(26,122,138,0.3)" stroke="#1A7A8A" stroke-width="1.5"/>
+        <circle cx="85" cy="70" r="7" fill="rgba(26,122,138,0.3)" stroke="#1A7A8A" stroke-width="1.5"/>
+        <circle cx="40" cy="105" r="6" fill="rgba(26,122,138,0.2)" stroke="#1A7A8A" stroke-width="1"/>
+        <circle cx="70" cy="105" r="6" fill="rgba(26,122,138,0.2)" stroke="#1A7A8A" stroke-width="1"/>
+        <line x1="55" y1="45" x2="25" y2="63" stroke="#00C2CB" stroke-width="1" opacity="0.6"/>
+        <line x1="55" y1="45" x2="85" y2="63" stroke="#00C2CB" stroke-width="1" opacity="0.6"/>
+        <line x1="25" y1="77" x2="40" y2="99" stroke="#1A7A8A" stroke-width="1" opacity="0.5"/>
+        <line x1="85" y1="77" x2="70" y2="99" stroke="#1A7A8A" stroke-width="1" opacity="0.5"/>
+        <line x1="40" y1="99" x2="70" y2="99" stroke="#1A7A8A" stroke-width="0.8" opacity="0.4"/>
+        <text x="55" y="128" fill="#8DA5B5" font-size="10" font-family="Inter" text-anchor="middle">RAG + LLM</text>
+      </g>
+      <g transform="translate(450,40)">
+        <rect x="0" y="0" width="110" height="120" rx="8" fill="rgba(0,194,203,0.05)" stroke="rgba(0,194,203,0.25)" stroke-width="1"/>
+        <circle cx="55" cy="45" r="22" fill="none" stroke="url(#flowGrad)" stroke-width="2" filter="url(#glow)"/>
+        <circle cx="55" cy="45" r="14" fill="rgba(0,194,203,0.12)" stroke="#00C2CB" stroke-width="1.5"/>
+        <text x="55" y="49" fill="#00C2CB" font-size="8" font-family="Inter" font-weight="700" text-anchor="middle">AI</text>
+        <text x="55" y="90" fill="#8DA5B5" font-size="10" font-family="Inter" text-anchor="middle">Knowledge</text>
+        <text x="55" y="103" fill="#8DA5B5" font-size="10" font-family="Inter" text-anchor="middle">Base</text>
+      </g>
+      <g transform="translate(640,40)">
+        <rect x="0" y="0" width="100" height="120" rx="8" fill="rgba(0,194,203,0.03)" stroke="rgba(0,194,203,0.2)" stroke-width="1"/>
+        <rect x="10" y="15" width="60" height="22" rx="6" fill="rgba(0,194,203,0.12)" stroke="#00C2CB" stroke-width="1"/>
+        <text x="40" y="30" fill="#00C2CB" font-size="7.5" font-family="Inter" text-anchor="middle">Your Question</text>
+        <rect x="30" y="47" width="60" height="22" rx="6" fill="rgba(26,122,138,0.2)" stroke="#1A7A8A" stroke-width="1"/>
+        <text x="60" y="62" fill="#F0F4F8" font-size="7.5" font-family="Inter" text-anchor="middle">AI Answer</text>
+        <rect x="10" y="78" width="60" height="22" rx="6" fill="rgba(0,194,203,0.08)" stroke="#00C2CB" stroke-width="0.8"/>
+        <text x="40" y="93" fill="#8DA5B5" font-size="7" font-family="Inter" text-anchor="middle">with sources</text>
+        <text x="50" y="115" fill="#8DA5B5" font-size="10" font-family="Inter" text-anchor="middle">Answers</text>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="how-inner">
+    <div class="how-header">
+      <span class="section-label">Methodology</span>
+      <h2 class="section-title">From raw files to expert AI — in three steps</h2>
+      <p class="section-sub">We combine battle-tested retrieval techniques with domain fine-tuning to deliver AI systems that actually understand your institution's knowledge.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00C2CB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </div>
+        <h3>Document Ingestion</h3>
+        <p>We process your PDF archives, theses, internal reports, and institutional documents — regardless of language or format — building a structured, searchable vector corpus.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00C2CB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="2" y1="12" x2="22" y2="12"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </div>
+        <h3>RAG + Fine-Tuning</h3>
+        <p>A Retrieval-Augmented Generation pipeline retrieves the most relevant passages at query time. For deeper specialization, we fine-tune a base LLM on your domain vocabulary and context.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00C2CB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+        </div>
+        <h3>Deployed Knowledge Interface</h3>
+        <p>Users interact via a conversational interface — asking questions, requesting summaries, or generating analyses — with every answer grounded in cited source documents from your corpus.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+  <div class="container">
+    <span class="section-label">Our Products</span>
+    <h2 class="section-title">Flagship & Sector Applications</h2>
+    <div class="products-grid">
+      <div class="product-card featured">
+        <span class="product-tag">Flagship Product · H2AI</span>
+        <h3>Hydrogen GPT</h3>
+        <p>The first Arabic-English LLM specialized in hydrogen technology. H2AI is trained on an extensive corpus of scientific articles, institutional reports, and policy documents covering hydrogen production, transport, storage, and national energy strategies. Ask it about electrolysis efficiencies, regulatory frameworks, or comparative storage methods — and receive sourced, expert-level answers.</p>
+        <a class="product-link" href="#contact">Request Early Access →</a>
+      </div>
+      <div class="product-card">
+        <span class="product-tag">Sector Application</span>
+        <h3>Digital Academic Libraries</h3>
+        <p>Transform university thesis repositories and journal archives into conversational search engines. Researchers find answers, not just documents — with automatic citation mapping across your institution's knowledge base.</p>
+        <a class="product-link" href="#contact">Learn More →</a>
+      </div>
+      <div class="product-card">
+        <span class="product-tag">Enterprise</span>
+        <h3>Corporate Knowledge Chatbots</h3>
+        <p>Give your teams instant, accurate access to internal procedures, technical manuals, and compliance documentation — deployed on your private infrastructure with full data sovereignty.</p>
+        <a class="product-link" href="#contact">Learn More →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="usecases" id="usecases">
+  <div class="container">
+    <span class="section-label">Domains</span>
+    <h2 class="section-title">The same technology, many verticals</h2>
+    <p class="section-sub">DiwanAI's infrastructure adapts to any knowledge-intensive sector with a significant documentary corpus.</p>
+    <div class="cases-grid">
+      <div class="case-card">
+        <div class="case-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#00C2CB" stroke-width="1.7" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+        <div><h4>Energy &amp; Hydrogen</h4><p>Scientific literature, policy documents, and engineering reports indexed for researchers, analysts, and regulators working on Algeria's hydrogen roadmap.</p></div>
+      </div>
+      <div class="case-card">
+        <div class="case-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#00C2CB" stroke-width="1.7" stroke-linecap="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <div><h4>Healthcare &amp; Medicine</h4><p>Clinical guidelines, pharmaceutical data, and medical literature transformed into a searchable assistant for hospitals and health authorities.</p></div>
+      </div>
+      <div class="case-card">
+        <div class="case-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#00C2CB" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <div><h4>Legal &amp; Regulatory</h4><p>Algerian legislation, jurisprudence, and compliance texts indexed for law firms, ministries, and public institutions needing rapid legal reference.</p></div>
+      </div>
+      <div class="case-card">
+        <div class="case-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#00C2CB" stroke-width="1.7" stroke-linecap="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <div><h4>Finance &amp; Banking</h4><p>Financial regulations, audit reports, and market analyses made searchable for banks, investment funds, and regulatory bodies.</p></div>
+      </div>
+      <div class="case-card">
+        <div class="case-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#00C2CB" stroke-width="1.7" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <div><h4>Agriculture &amp; Food Security</h4><p>Research reports, agronomic data, and field studies synthesized into actionable intelligence for agricultural agencies and cooperatives.</p></div>
+      </div>
+      <div class="case-card">
+        <div class="case-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#00C2CB" stroke-width="1.7" stroke-linecap="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+        <div><h4>Academic Research</h4><p>University libraries and thesis archives become interactive research assistants — helping students and faculty navigate years of institutional knowledge.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about">
+    <div class="about-logo"><img src="logo.png" alt="DiwanAI"/></div>
+    <span class="section-label" style="display:block;text-align:center;">About DiwanAI</span>
+    <h2 class="section-title" style="text-align:center;">Built in Algeria, designed for institutions</h2>
+    <p>DiwanAI is an Algerian AI startup whose mission is to bring sovereign, specialized large language model infrastructure to Algerian institutions and enterprises. We believe that knowledge locked in document archives has enormous untapped potential — and that AI is the key to unlocking it.</p>
+    <p>Our approach combines open-source LLM foundations with domain-specific retrieval and fine-tuning techniques, deployed on local infrastructure to ensure full data confidentiality and regulatory compliance. Every system we build is adapted to the linguistic and institutional realities of the Algerian context, with support for Arabic, French, and English.</p>
+    <p>The name <em class="highlight">Dīwān</em> — from the Arabic دِيوان — historically refers to a great collection or registry of knowledge. We are building the modern equivalent: an intelligent, queryable corpus for the institutions that shape Algeria's future.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <span class="section-label">Contact</span>
+    <h2 class="section-title">Ready to transform your knowledge base?</h2>
+    <p class="section-sub">Tell us about your institution and your documentary corpus. We will assess fit and design a proof of concept tailored to your needs.</p>
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <input type="text" name="org" placeholder="Institution / Organization name" required/>
+      <input type="email" name="email" placeholder="Your professional email" required/>
+      <input type="text" name="domain" placeholder="Domain of interest (e.g. Energy, Legal, Healthcare…)"/>
+      <textarea name="message" placeholder="Briefly describe your corpus and use case"></textarea>
+      <button type="submit" id="submitBtn">Send Request</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">
+    <img src="logo.png" alt="DiwanAI"/>
+    <span>Dīwān AI</span>
+  </div>
+  <span class="footer-copy">© 2025 DiwanAI · Tlemcen, Algeria · All rights reserved</span>
+  <div class="footer-links">
+    <a href="#how">How it Works</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
